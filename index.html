@@ -1,1 +1,311 @@
-<!doctype html>
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Монголын түүх</title>
+
+<style>
+{
+
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f5f2eb;
+  color: #242424;
+}
+
+header {
+  background: #182b45;
+  color: white;
+  padding: 22px;
+  text-align: center;
+}
+
+header h1 {
+  font-size: 32px;
+  margin-bottom: 8px;
+}
+
+nav {
+  background: #263f5e;
+  padding: 15px;
+  text-align: center;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 10px;
+  font-size: 15px;
+}
+
+nav a:hover {
+  color: #e8bd72;
+}
+
+.hero {
+  min-height: 380px;
+  background: linear-gradient(
+    rgba(0,0,0,0.55),
+    rgba(0,0,0,0.55)
+  ), url('https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=1600');
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+  padding: 30px;
+}
+
+.hero h2 {
+  font-size: 42px;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  font-size: 18px;
+  line-height: 1.7;
+}
+
+.container {
+  max-width: 1100px;
+  margin: auto;
+  padding: 45px 20px;
+}
+
+.section-title {
+  text-align: center;
+  color: #182b45;
+  margin-bottom: 30px;
+  font-size: 29px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns:
+  repeat(auto-fit, minmax(240px, 1fr));
+  gap: 22px;
+}
+
+.card {
+  background: white;
+  border-radius: 12px;
+  padding: 25px;
+  box-shadow: 0 3px 12px #00000015;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card h3 {
+  color: #a16d2d;
+  margin-bottom: 13px;
+}
+
+.card p {
+  line-height: 1.7;
+}
+
+.year {
+  color: #b17b32;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.facts {
+  background: #182b45;
+  color: white;
+  text-align: center;
+  padding: 45px 20px;
+}
+
+.facts h2 {
+  margin-bottom: 20px;
+}
+
+footer {
+  background: #101d30;
+  color: white;
+  text-align: center;
+  padding: 25px;
+}
+
+@media(max-width:600px) {
+  .hero h2 {
+    font-size: 30px;
+  }
+
+  nav a {
+    display: inline-block;
+    margin: 7px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>🇲🇳 МОНГОЛЫН ТҮҮХ</h1>
+  <p>Өвөг дээдсийн түүх, өв соёлоороо бахархъя</p>
+</header>
+
+<nav>
+  <a href="#home">Нүүр</a>
+  <a href="#history">Түүх</a>
+  <a href="#timeline">Он дараалал</a>
+  <a href="#facts">Сонирхолтой баримт</a>
+</nav>
+
+<section class="hero" id="home">
+  <div>
+    <h2>Монголын бахархалт түүх</h2>
+    <p>
+      Мянга мянган жилийн түүхтэй Монгол орон.
+      <br>
+      Өнгөрснөө мэдэж, ирээдүйгээ бүтээцгээе.
+    </p>
+  </div>
+</section>
+
+<section class="container" id="history">
+  <h2 class="section-title">Монголын түүхэн үеүүд</h2>
+
+  <div class="cards">
+
+    <div class="card">
+      <h3>Эртний Монгол</h3>
+      <p>
+        Монгол нутагт эрт үеэс хүн амьдарч,
+        нүүдлийн мал аж ахуй, өвөрмөц соёл
+        иргэншил хөгжиж ирсэн.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>Их Монгол Улс</h3>
+      <p>
+        1206 онд Тэмүжин Их Монгол Улсыг
+        байгуулж, Чингис хаан хэмээн өргөмжлөгдсөн.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>Юань улс</h3>
+      <p>
+        Хубилай хаан 1271 онд Юань улсыг
+        тунхаглаж, Хятадад шинэ төрийн
+        засаглалыг байгуулсан.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>Манжийн эрхшээл</h3>
+      <p>
+        Монголын олон нутаг Манж Чин улсын
+        эрхшээлд орж, үндэсний эрх чөлөөний
+        төлөө тэмцэл өрнөсөн.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>1911 оны хувьсгал</h3>
+      <p>
+        1911 онд Монголчууд үндэсний эрх
+        чөлөөний хөдөлгөөн өрнүүлж,
+        тусгаар тогтнолоо сэргээн тунхагласан.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>1921 оны хувьсгал</h3>
+      <p>
+        1921 оны Ардын хувьсгалын үр дүнд
+        Монголын тусгаар тогтнолыг
+        бэхжүүлэх үйл явц өрнөсөн.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>Орчин үеийн Монгол</h3>
+      <p>
+        1990 онд ардчилсан хувьсгал өрнөж,
+        1992 онд шинэ Үндсэн хууль батлагдсан.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<section class="container" id="timeline">
+  <h2 class="section-title">Түүхэн он дараалал</h2>
+
+  <div class="cards">
+
+    <div class="card">
+      <p class="year">1206 он</p>
+      <h3>Их Монгол Улс байгуулагдав</h3>
+      <p>Тэмүжин Чингис хаанд өргөмжлөгдөв.</p>
+    </div>
+
+    <div class="card">
+      <p class="year">1271 он</p>
+      <h3>Юань улс</h3>
+      <p>Хубилай хаан Юань улсыг тунхаглав.</p>
+    </div>
+
+    <div class="card">
+      <p class="year">1911 он</p>
+      <h3>Тусгаар тогтнолоо сэргээв</h3>
+      <p>Монгол Улс тусгаар тогтнолоо тунхаглав.</p>
+    </div>
+
+    <div class="card">
+      <p class="year">1921 он</p>
+      <h3>Ардын хувьсгал</h3>
+      <p>Монголд Ардын хувьсгал ялсан.</p>
+    </div>
+
+    <div class="card">
+      <p class="year">1990 он</p>
+      <h3>Ардчилсан хувьсгал</h3>
+      <p>Ардчилсан өөрчлөлт эхэлсэн.</p>
+    </div>
+
+    <div class="card">
+      <p class="year">1992 он</p>
+      <h3>Шинэ Үндсэн хууль</h3>
+      <p>Монгол Улсын шинэ Үндсэн хууль батлагдав.</p>
+    </div>
+
+  </div>
+</section>
+
+<section class="facts" id="facts">
+  <h2>Монголын тухай сонирхолтой баримт</h2>
+  <p>
+    Чингис хаан 1206 онд Их Монгол Улсыг байгуулсан.
+  </p>
+  <br>
+  <p>
+    Монгол бол нүүдлийн соёл иргэншлийн
+    баялаг өв уламжлалтай орон юм.
+  </p>
+</section>
+
+<footer>
+  <p>© 2026 Монголын түүх | Боловсролын төсөл</p>
+  <p>Өнгөрсөн түүхээ мэддэг хүн ирээдүйгээ бүтээнэ.</p>
+</footer>
+
+</body>
+</html>
